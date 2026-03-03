@@ -1,0 +1,53 @@
+drive.google.com:
+  - "#WWNEkf" # top toolbar
+  - .fkkwSc # top toolbar (different)
+  - .iQnZTe.SMHH7 # summarize this file toolbar
+  - .vfUWtf # gemini toolbar
+  - "#summarizeFolder" # summarize this folder
+  - .De8rPe # summarize this folder again
+  - .KuPsyb # list of gemini prompts
+  - .a-b-HFUoid-cSnan # uninvited document summary
+  - .ndfHFb-c4YZDc-HFUoid-cSnan # uninvited document summary, again
+  - .aXe95b # gemini catch up on documents added by others in folder view
+  - .JxSEve:has(.MiHHEf) # gemini catch up v2
+  - .e5dYA # gemini summary of document contents in folder view
+  - 'div[role=menuitem]:has(path[d^="M280-520v-80H600v80H280Zm0"])' # summarize this file context menu
+  - '[role=menuitem]:has(path[d^="M9 22V4H11V22H9ZM13 18V8H15V18H13ZM5"])' # create an audio overview context menu
+  - .a-b-od-d-gc-c:has(.a-b-yb-cp5i1d-IWrxCc) # create an audio overview button
+  - .gssb_sbc # gemini in search menu
+  - .oaTPh # Summarize this file in preview popup
+  - "#viewer-sidekick-button" # Gemini icon
+  - .TLiyPe # Gemini button by user icon
+  - .DbMyfd # create an audio overview in toolbar
+  - '[role=menuitem]:has(path[d^="M480 976q0-83-31.5-156T363"])' # Ask gemini menu item in menus
+  - '[role=menuitem]:has(path[d^="M360-80V-800h80V-80H360ZM520-240V"])' # audio overview menu item
+
+notion.so:
+  - .notion-ai-button # Notion AI button
+  - .notion-outliner-agents-header-container # Agents section in side panel
+
+duckduckgo.com:
+  - .ofDl_1VxUG_EKc3b9E3x.XvPRmQVeIoCP5lQhICTv > li:nth-of-type(1) # AI Chat button
+  - .ofDl_1VxUG_EKc3b9E3x.XvPRmQVeIoCP5lQhICTv > li:nth-of-type(2) # Search assist button
+  - .m94aMCA3hTXDNQYZ_qAz # Search Assist in results
+  - '[href="https://duck.ai/"]' # Link to duck.ai in right sidebar
+
+chatgpt.com:
+  - .group\/composer # Search bar
+
+app.slack.com:
+  - .sparkleWrapper__IwZNS # Slack AI button
+
+mail.google.com:
+  - .Zmxtcf # top toolbar
+  - .r4vW1e # top toolbar (different)
+  - .wG.J-Z-I.bDl # help me write
+  - .jKzJCd # help me write
+  - .B6t8wd # suggested replies
+  - .eJPjde # blue "summary" box (added 2025-09)
+  - .einvLd # summarize this email v2.0
+  - .JLWipf # AI search result summaries
+
+github.com:
+  - ".prc-Stack-Stack-UQ9k6.hide-md.hide-sm > span" # Copilot button in top sidebar
+  - li.ActionList-sectionDivider:nth-of-type(3) # Copilot in search bar

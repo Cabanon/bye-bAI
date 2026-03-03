@@ -1,0 +1,7 @@
+drive.google.com###WWNEkf,.fkkwSc,.iQnZTe.SMHH7,.vfUWtf,#summarizeFolder,.De8rPe,.KuPsyb,.a-b-HFUoid-cSnan,.ndfHFb-c4YZDc-HFUoid-cSnan,.aXe95b,.JxSEve:has(.MiHHEf),.e5dYA,div[role=menuitem]:has(path[d^="M280-520v-80H600v80H280Zm0"]),[role=menuitem]:has(path[d^="M9 22V4H11V22H9ZM13 18V8H15V18H13ZM5"]),.a-b-od-d-gc-c:has(.a-b-yb-cp5i1d-IWrxCc),.gssb_sbc,.oaTPh,#viewer-sidekick-button,.TLiyPe,.DbMyfd,[role=menuitem]:has(path[d^="M480 976q0-83-31.5-156T363"]),[role=menuitem]:has(path[d^="M360-80V-800h80V-80H360ZM520-240V"])
+notion.so##.notion-ai-button,.notion-outliner-agents-header-container
+duckduckgo.com##.ofDl_1VxUG_EKc3b9E3x.XvPRmQVeIoCP5lQhICTv > li:nth-of-type(1),.ofDl_1VxUG_EKc3b9E3x.XvPRmQVeIoCP5lQhICTv > li:nth-of-type(2),.m94aMCA3hTXDNQYZ_qAz,[href="https://duck.ai/"]
+chatgpt.com##.group\/composer
+app.slack.com##.sparkleWrapper__IwZNS
+mail.google.com##.Zmxtcf,.r4vW1e,.wG.J-Z-I.bDl,.jKzJCd,.B6t8wd,.eJPjde,.einvLd,.JLWipf
+github.com##.prc-Stack-Stack-UQ9k6.hide-md.hide-sm > span,li.ActionList-sectionDivider:nth-of-type(3)
